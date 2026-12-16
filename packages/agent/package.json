@@ -1,0 +1,43 @@
+{
+  "name": "@metamonitor/agent",
+  "version": "0.1.0",
+  "description": "The crowd behind crypto narratives on X for agents: each one's lifecycle stage, distinct accounts, quality, organic or coordinated, and the odds its crowd grows. A holder key, or x402 in USDC on Solana from the agent's wallet.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "keywords": [
+    "metamonitor",
+    "crypto",
+    "narratives",
+    "x402",
+    "solana",
+    "agents"
+  ],
+  "homepage": "https://www.metamonitor.live",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pavlovskisad/metamonitor-agents.git",
+    "directory": "packages/agent"
+  },
+  "bugs": {
+    "url": "https://github.com/pavlovskisad/metamonitor-agents/issues"
+  }
+}

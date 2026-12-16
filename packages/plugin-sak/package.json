@@ -1,0 +1,51 @@
+{
+  "name": "@metamonitor/plugin-sak",
+  "version": "0.1.0",
+  "description": "Solana Agent Kit plugin: the crowd behind crypto narratives on X, each with its lifecycle stage, quality, organic or coordinated and the odds its crowd grows (the brief, a crowd check, a coin kit), paid over x402 in USDC from the agent's own wallet, or free with an mm555 holder key.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "dependencies": {
+    "@metamonitor/agent": "^0.1.0"
+  },
+  "peerDependencies": {
+    "solana-agent-kit": "^2.0.0",
+    "@solana/web3.js": "^1.98.0",
+    "zod": "^3.24.0"
+  },
+  "keywords": [
+    "solana-agent-kit",
+    "plugin",
+    "metamonitor",
+    "crypto",
+    "narratives",
+    "x402",
+    "solana"
+  ],
+  "homepage": "https://www.metamonitor.live",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pavlovskisad/metamonitor-agents.git",
+    "directory": "packages/plugin-sak"
+  },
+  "bugs": {
+    "url": "https://github.com/pavlovskisad/metamonitor-agents/issues"
+  }
+}

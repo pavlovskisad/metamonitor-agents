@@ -1,0 +1,97 @@
+{
+  "name": "@metamonitor/plugin-eliza",
+  "version": "0.1.0",
+  "description": "ElizaOS plugin: what the crypto crowd on X is forming around, in the agent's context, each narrative with its stage, quality, organic or coordinated and the odds its crowd grows, and a check on whether a crowd stands behind a topic or a ticker. Pays over x402 from the agent's wallet, or takes an mm555 holder key.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "dependencies": {
+    "@metamonitor/agent": "^0.1.0"
+  },
+  "peerDependencies": {
+    "@elizaos/core": ">=2.0.0",
+    "@solana/web3.js": "^1.98.0"
+  },
+  "peerDependenciesMeta": {
+    "@solana/web3.js": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "elizaos",
+    "elizaos-plugins",
+    "plugin",
+    "metamonitor",
+    "crypto",
+    "narratives",
+    "x402",
+    "solana"
+  ],
+  "homepage": "https://www.metamonitor.live",
+  "license": "MIT",
+  "agentConfig": {
+    "pluginType": "elizaos:plugin:1.0.0",
+    "pluginParameters": {
+      "METAMONITOR_KEY": {
+        "type": "string",
+        "description": "An mm555 holder key (made at metamonitor.live/export): every call free. Optional.",
+        "required": false,
+        "sensitive": true
+      },
+      "SOLANA_PRIVATE_KEY": {
+        "type": "string",
+        "description": "The agent wallet's secret key (base58, or a JSON byte array), to pay per call over x402 in USDC when there is no holder key. It pays no SOL.",
+        "required": false,
+        "sensitive": true
+      },
+      "SOLANA_RPC_URL": {
+        "type": "string",
+        "description": "RPC for the payment's blockhash. Default https://api.mainnet-beta.solana.com.",
+        "required": false,
+        "sensitive": false
+      },
+      "METAMONITOR_MAX_USD_PER_DAY": {
+        "type": "number",
+        "description": "The most the plugin pays in a UTC day. Default 5.",
+        "required": false,
+        "sensitive": false
+      },
+      "METAMONITOR_BRIEF_MINUTES": {
+        "type": "number",
+        "description": "How often the brief in context is refreshed (each refresh is one paid call). Default 60.",
+        "required": false,
+        "sensitive": false
+      },
+      "METAMONITOR_BASE_URL": {
+        "type": "string",
+        "description": "Where the API is. Default https://www.metamonitor.live.",
+        "required": false,
+        "sensitive": false
+      }
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pavlovskisad/metamonitor-agents.git",
+    "directory": "packages/plugin-eliza"
+  },
+  "bugs": {
+    "url": "https://github.com/pavlovskisad/metamonitor-agents/issues"
+  }
+}
